@@ -1,0 +1,86 @@
+{
+  "theme": "Light Theme",
+  "archetype": "3 (Pastel & Soft) with Neo-Brutalist Twist",
+  "colors": {
+    "background": "#FDFBF7",
+    "surface": "#FFFFFF",
+    "primary": "#FEF08A",
+    "secondary": "#A7F3D0",
+    "accent_1": "#DDD6FE",
+    "accent_2": "#FFD1BA",
+    "text_primary": "#09090B",
+    "text_secondary": "#52525B",
+    "border": "#09090B",
+    "danger": "#F87171",
+    "success": "#4ADE80",
+    "warning": "#FBBF24"
+  },
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "IBM Plex Mono",
+    "font_imports": [
+      "https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    ],
+    "h1": "text-4xl sm:text-5xl lg:text-6xl font-black tracking-tighter",
+    "h2": "text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight",
+    "h3": "text-xl sm:text-2xl font-bold tracking-tight",
+    "body": "text-base font-normal leading-relaxed",
+    "small": "text-sm font-medium"
+  },
+  "layout_spacing": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "bento_grid": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+    "card_padding": "p-6 sm:p-8"
+  },
+  "components": {
+    "card": {
+      "base": "bg-white border-2 border-black rounded-none shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-transform duration-200",
+      "hover": "hover:-translate-y-1 hover:translate-x-1 hover:shadow-[8px_8px_0px_0px_rgba(0,0,0,1)]",
+      "description": "Neo-brutalist card with solid black border and hard offset shadow. On hover, it lifts slightly."
+    },
+    "button": {
+      "primary": "bg-[#FEF08A] text-black border-2 border-black rounded-none shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] px-6 py-3 font-bold uppercase tracking-wider transition-all hover:bg-[#FDE047] hover:-translate-y-[2px] hover:-translate-x-[2px] hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] active:translate-y-[4px] active:translate-x-[4px] active:shadow-none",
+      "secondary": "bg-white text-black border-2 border-black rounded-none shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] px-6 py-3 font-bold uppercase tracking-wider transition-all hover:bg-gray-50 hover:-translate-y-[2px] hover:-translate-x-[2px] hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] active:translate-y-[4px] active:translate-x-[4px] active:shadow-none",
+      "danger": "bg-[#F87171] text-white border-2 border-black rounded-none shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] px-6 py-3 font-bold uppercase tracking-wider transition-all hover:bg-red-500 hover:-translate-y-[2px] hover:-translate-x-[2px] hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] active:translate-y-[4px] active:translate-x-[4px] active:shadow-none"
+    },
+    "input": {
+      "base": "bg-white border-2 border-black rounded-none px-4 py-3 font-medium placeholder-gray-500 focus:outline-none focus:ring-0 focus:border-black focus:shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-shadow"
+    },
+    "badge": {
+      "base": "inline-flex items-center px-2.5 py-0.5 border-2 border-black text-xs font-bold uppercase tracking-wider",
+      "admin": "bg-[#A7F3D0] text-black",
+      "member": "bg-[#DDD6FE] text-black",
+      "todo": "bg-white text-black",
+      "in_progress": "bg-[#FEF08A] text-black",
+      "done": "bg-[#A7F3D0] text-black",
+      "overdue": "bg-[#F87171] text-white"
+    }
+  },
+  "media": {
+    "auth_background": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/fe5a27fe-5d06-48b0-986d-6b8c78527a85/images/aaf82a58dfa1d23d2bbb57ee8e33d23b78dd71115e5b3cb0db23da3262366c43.png",
+      "description": "Abstract neo-brutalist geometric pattern for the login/signup split screen."
+    },
+    "empty_tasks": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/fe5a27fe-5d06-48b0-986d-6b8c78527a85/images/63018d0fa85b57bf007258566de4d75f3e1f46b1253028d969d73f4657b603ae.png",
+      "description": "Illustration for empty state when there are no tasks."
+    },
+    "avatars": [
+      "https://images.unsplash.com/photo-1762522927402-f390672558d8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHNtaWxpbmd8ZW58MHx8fHwxNzc3OTcyODI5fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1762522921456-cdfe882d36c3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHNtaWxpbmd8ZW58MHx8fHwxNzc3OTcyODI5fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1651684215020-f7a5b6610f23?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHNtaWxpbmd8ZW58MHx8fHwxNzc3OTcyODI5fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1576558656222-ba66febe3dec?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHNtaWxpbmd8ZW58MHx8fHwxNzc3OTcyODI5fDA&ixlib=rb-4.1.0&q=85"
+    ]
+  },
+  "specific_guidance": {
+    "auth_pages": "Use a split-screen layout. Left side: the auth_background image stretching full height with cover fit. Right side: Login/Signup form centered. Use the Neo-Brutalist card for the form container with bright primary (#FEF08A) button. Ensure 'data-testid' is on all inputs and buttons.",
+    "main_layout": "Sidebar navigation with a top header. Sidebar background #FDFBF7, right border 2px solid black. Main content area background #FDFBF7. Active sidebar link should have a bright pastel background (e.g., #FEF08A) and black border. Use lucide-react for icons.",
+    "dashboard_widgets": "Use bento_grid. Widgets should use the Neo-brutalist card style. Use different pastel colors for different metric cards: Total (#FFFFFF), Todo (#A7F3D0), In-Progress (#FEF08A), Done (#DDD6FE). Overdue should be striking (#F87171 with white text).",
+    "project_list_grid": "Grid layout. Each project card has a thick black border and shadow. Use color blocking for the top section of the card (e.g., randomly assign #A7F3D0, #DDD6FE, #FFD1BA to project headers). Include role badges for Admin/Member.",
+    "project_detail": "Tabs for Tasks and Members. Use Shadcn Tabs but override styles to look Neo-brutalist (active tab gets a solid background color and black border, rounded-none). Kanban view for tasks: Columns have 2px black borders, no shadow. Task cards inside have shadows. Task cards use 'Outfit' for titles.",
+    "task_comments": "A vertical thread inside the task drawer/modal. Comment bubbles have a 2px black border and square corners. Avatar is a square with a black border.",
+    "empty_states": "Use the empty_tasks illustration centered in a bento box with an H3 title and a primary CTA button."
+  },
+  "testing": "All interactive and key informational elements MUST include a `data-testid` attribute (e.g., `data-testid='login-button'`).",
+  "icons_library": "lucide-react"
+}

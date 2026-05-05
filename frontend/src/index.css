@@ -1,0 +1,188 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --tf-bg: #fdfbf7;
+  --tf-surface: #ffffff;
+  --tf-primary: #fef08a;
+  --tf-secondary: #a7f3d0;
+  --tf-accent1: #ddd6fe;
+  --tf-accent2: #ffd1ba;
+  --tf-text: #09090b;
+  --tf-muted: #52525b;
+  --tf-border: #09090b;
+  --tf-danger: #f87171;
+  --tf-success: #4ade80;
+  --tf-warning: #fbbf24;
+
+  --background: 46 60% 98%;
+  --foreground: 240 6% 5%;
+  --card: 0 0% 100%;
+  --card-foreground: 240 6% 5%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 240 6% 5%;
+  --primary: 54 97% 73%;
+  --primary-foreground: 240 6% 5%;
+  --secondary: 152 76% 80%;
+  --secondary-foreground: 240 6% 5%;
+  --muted: 46 30% 95%;
+  --muted-foreground: 240 4% 35%;
+  --accent: 252 92% 92%;
+  --accent-foreground: 240 6% 5%;
+  --destructive: 0 84% 70%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 240 6% 5%;
+  --input: 240 6% 5%;
+  --ring: 240 6% 5%;
+  --radius: 0rem;
+  --chart-1: 152 76% 80%;
+  --chart-2: 54 97% 73%;
+  --chart-3: 252 92% 92%;
+  --chart-4: 23 100% 86%;
+  --chart-5: 0 84% 70%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--tf-bg);
+  color: var(--tf-text);
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* Neo-brutalist component helpers */
+.nb-card {
+  background: #ffffff;
+  border: 2px solid var(--tf-border);
+  box-shadow: 4px 4px 0 0 var(--tf-border);
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+.nb-card-hover:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0 0 var(--tf-border);
+}
+
+.nb-btn {
+  border: 2px solid var(--tf-border);
+  box-shadow: 4px 4px 0 0 var(--tf-border);
+  font-family: "Outfit", sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.6rem 1.1rem;
+  background: var(--tf-primary);
+  color: var(--tf-text);
+  transition:
+    transform 120ms ease,
+    box-shadow 120ms ease,
+    background-color 150ms ease;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.nb-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 0 var(--tf-border);
+}
+.nb-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0 0 0 0 var(--tf-border);
+}
+.nb-btn-white {
+  background: #ffffff;
+}
+.nb-btn-danger {
+  background: var(--tf-danger);
+  color: #fff;
+}
+.nb-btn-mint {
+  background: var(--tf-secondary);
+}
+.nb-btn-violet {
+  background: var(--tf-accent1);
+}
+
+.nb-input {
+  background: #ffffff;
+  border: 2px solid var(--tf-border);
+  padding: 0.7rem 0.9rem;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 500;
+  width: 100%;
+  outline: none;
+  transition: box-shadow 150ms ease;
+}
+.nb-input:focus {
+  box-shadow: 4px 4px 0 0 var(--tf-border);
+}
+
+.nb-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  border: 2px solid var(--tf-border);
+  font-family: "Outfit", sans-serif;
+  font-weight: 700;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.15rem 0.5rem;
+  background: #fff;
+}
+
+.bg-dot-grid {
+  background-image: radial-gradient(rgba(9, 9, 11, 0.15) 1.2px, transparent 1.2px);
+  background-size: 18px 18px;
+}
+
+/* Kanban column styles */
+.kanban-col {
+  border: 2px solid var(--tf-border);
+  background: #ffffff;
+  min-height: 300px;
+}
+
+/* Loading shimmer */
+@keyframes tf-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+.tf-pulse {
+  animation: tf-pulse 1.4s ease-in-out infinite;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--tf-border);
+  border: 2px solid var(--tf-bg);
+}
+::-webkit-scrollbar-track {
+  background: var(--tf-bg);
+}
